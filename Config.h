@@ -7,8 +7,8 @@ namespace Config {
   constexpr uint8_t PIN_STATUS_LED = 2;
 
   // Rede e Servidor (usados na Etapa 5/6)
-  constexpr char WIFI_SSID[] = "SEU_WIFI_AQUI";
-  constexpr char WIFI_PASSWORD[] = "SUA_SENHA_AQUI";
+  constexpr char WIFI_SSID[] = "AP01";
+  constexpr char WIFI_PASSWORD[] = "Pm7@casa70";
   constexpr char MDNS_HOSTNAME[] = "petfeeder";
   constexpr uint16_t HTTP_PORT = 80;
   constexpr unsigned long WIFI_RECONNECT_INTERVAL_MS = 30000UL;
